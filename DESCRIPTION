@@ -1,0 +1,15 @@
+Package: praiseme
+Title: Deliver Praise to Someone
+Version: 0.0.0.9000
+Authors@R: person("Jane", "Doe",,"a@a.com", role = c("aut", "cre"))
+Description: We all deserve a little encouragement sometimes to keep us 
+    going. This package aims to deliver a little praise whenever you need it.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    glue
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
